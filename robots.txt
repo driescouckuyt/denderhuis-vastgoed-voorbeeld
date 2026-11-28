@@ -1,0 +1,4 @@
+# Voorbeeldsite voor een opleiding. Dit kantoor bestaat niet.
+# AI-tools mogen de site ophalen. Zoekmachines nemen ze niet op door de noindex op elke pagina.
+User-agent: *
+Allow: /

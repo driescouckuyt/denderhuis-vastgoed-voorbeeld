@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-label="Schema van de kelderverdieping met de eigen kelderberging en de fietsenberging">
+<title>Schema van de kelderverdieping met de eigen kelderberging en de fietsenberging</title>
+<rect width="760" height="420" fill="#F3F4F2"/>
+<text x="380.0" y="40" font-family="'Source Sans 3','Source Sans Pro','Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" fill="#1F4E5F" text-anchor="middle">Kelderverdieping van de residentie</text>
+<rect x="60" y="70" width="640" height="260" fill="#E3E7E4" stroke="#2B3A40" stroke-width="6"/>
+<rect x="60" y="70" width="70" height="95" fill="#FFFFFF" stroke="#2B3A40" stroke-width="2.5"/>
+<rect x="60" y="235" width="70" height="95" fill="#FFFFFF" stroke="#2B3A40" stroke-width="2.5"/>
+<rect x="130" y="70" width="70" height="95" fill="#FFFFFF" stroke="#2B3A40" stroke-width="2.5"/>
+<rect x="130" y="235" width="70" height="95" fill="#FFFFFF" stroke="#2B3A40" stroke-width="2.5"/>
+<rect x="200" y="70" width="70" height="95" fill="#F3E3BF" stroke="#2B3A40" stroke-width="2.5"/>
+<rect x="200" y="235" width="70" height="95" fill="#FFFFFF" stroke="#2B3A40" stroke-width="2.5"/>
+<rect x="270" y="70" width="70" height="95" fill="#FFFFFF" stroke="#2B3A40" stroke-width="2.5"/>
+<rect x="270" y="235" width="70" height="95" fill="#FFFFFF" stroke="#2B3A40" stroke-width="2.5"/>
+<rect x="340" y="70" width="70" height="95" fill="#FFFFFF" stroke="#2B3A40" stroke-width="2.5"/>
+<rect x="340" y="235" width="70" height="95" fill="#FFFFFF" stroke="#2B3A40" stroke-width="2.5"/>
+<rect x="410" y="70" width="70" height="95" fill="#FFFFFF" stroke="#2B3A40" stroke-width="2.5"/>
+<rect x="410" y="235" width="70" height="95" fill="#FFFFFF" stroke="#2B3A40" stroke-width="2.5"/>
+<text x="235" y="122" font-family="'Source Sans 3','Source Sans Pro','Segoe UI',Arial,sans-serif" font-size="13" font-weight="600" fill="#2B3A40" text-anchor="middle">eigen</text>
+<text x="235" y="138" font-family="'Source Sans 3','Source Sans Pro','Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" fill="#1F4E5F" text-anchor="middle">6 m²</text>
+<text x="270" y="205" font-family="'Source Sans 3','Source Sans Pro','Segoe UI',Arial,sans-serif" font-size="15" font-weight="400" fill="#2B3A40" text-anchor="middle">Gang met kelderbergingen</text>
+<rect x="480" y="70" width="220" height="160" fill="#FFFFFF" stroke="#2B3A40" stroke-width="3"/><text x="590.0" y="146.5" font-family="'Source Sans 3','Source Sans Pro','Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#2B3A40" text-anchor="middle">Fietsenberging</text><text x="590.0" y="163.5" font-family="'Source Sans 3','Source Sans Pro','Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#2B3A40" text-anchor="middle">(gemeenschappelijk)</text>
+<rect x="480" y="230" width="110" height="100" fill="#DCE6E9" stroke="#2B3A40" stroke-width="3"/><text x="535.0" y="285.0" font-family="'Source Sans 3','Source Sans Pro','Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#2B3A40" text-anchor="middle">Lift</text>
+<rect x="590" y="230" width="110" height="100" fill="#DCE6E9" stroke="#2B3A40" stroke-width="3"/><text x="645.0" y="285.0" font-family="'Source Sans 3','Source Sans Pro','Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#2B3A40" text-anchor="middle">Trap</text>
+<text x="380.0" y="398" font-family="'Source Sans 3','Source Sans Pro','Segoe UI',Arial,sans-serif" font-size="14" font-weight="400" fill="#55636A" text-anchor="middle">Schema, niet op schaal. De kelderberging van het appartement is in oker aangeduid.</text>
+</svg>

@@ -1,0 +1,15 @@
+# Render Blueprint voor de voorbeeldsite van Denderhuis Vastgoed (fictief kantoor, opleidingsmateriaal).
+# Gaat ervan uit dat de inhoud van deze map website\ de root van de Git-repository is.
+# Staat de site in een submap van de repository, zet dan rootDir op die submap (zie LEESMIJ-hosting.md).
+services:
+  - type: web
+    runtime: static
+    name: denderhuis-vastgoed
+    # Geen build nodig. Render vraagt een buildCommand voor elke service zonder Docker,
+    # daarom staat hier een commando dat niets doet.
+    buildCommand: echo "Geen build nodig"
+    staticPublishPath: ./
+    headers:
+      - path: /*
+        name: X-Robots-Tag
+        value: noindex, nofollow

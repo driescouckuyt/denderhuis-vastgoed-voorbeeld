@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 600" width="840" height="600" role="img" aria-label="Schematische plattegrond van het gelijkvloers">
+<title>Schematische plattegrond van het gelijkvloers</title>
+<rect width="840" height="600" fill="#F3F4F2"/>
+<text x="420.0" y="40" font-family="'Source Sans 3','Source Sans Pro','Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" fill="#1F4E5F" text-anchor="middle">Gelijkvloers</text>
+<rect x="60" y="70" width="140" height="150" fill="#FFFFFF" stroke="#2B3A40" stroke-width="3"/><text x="130.0" y="150.0" font-family="'Source Sans 3','Source Sans Pro','Segoe UI',Arial,sans-serif" font-size="16" font-weight="600" fill="#2B3A40" text-anchor="middle">Bureau</text>
+<rect x="200" y="70" width="140" height="150" fill="#FFFFFF" stroke="#2B3A40" stroke-width="3"/><text x="270.0" y="150.0" font-family="'Source Sans 3','Source Sans Pro','Segoe UI',Arial,sans-serif" font-size="16" font-weight="600" fill="#2B3A40" text-anchor="middle">Inkomhal</text>
+<rect x="340" y="70" width="80" height="150" fill="#FFFFFF" stroke="#2B3A40" stroke-width="3"/><text x="380.0" y="150.0" font-family="'Source Sans 3','Source Sans Pro','Segoe UI',Arial,sans-serif" font-size="14" font-weight="600" fill="#2B3A40" text-anchor="middle">Toilet</text>
+<rect x="420" y="70" width="150" height="230" fill="#FFFFFF" stroke="#2B3A40" stroke-width="3"/><text x="495.0" y="181.0" font-family="'Source Sans 3','Source Sans Pro','Segoe UI',Arial,sans-serif" font-size="16" font-weight="600" fill="#2B3A40" text-anchor="middle">Keuken</text><text x="495.0" y="199.0" font-family="'Source Sans 3','Source Sans Pro','Segoe UI',Arial,sans-serif" font-size="16" font-weight="600" fill="#2B3A40" text-anchor="middle">met eethoek</text>
+<rect x="420" y="300" width="150" height="130" fill="#FFFFFF" stroke="#2B3A40" stroke-width="3"/><text x="495.0" y="370.0" font-family="'Source Sans 3','Source Sans Pro','Segoe UI',Arial,sans-serif" font-size="16" font-weight="600" fill="#2B3A40" text-anchor="middle">Wasplaats</text>
+<rect x="60" y="220" width="360" height="210" fill="#FFFFFF" stroke="#2B3A40" stroke-width="3"/><text x="240.0" y="317.0" font-family="'Source Sans 3','Source Sans Pro','Segoe UI',Arial,sans-serif" font-size="16" font-weight="600" fill="#2B3A40" text-anchor="middle">Living met haard</text><text x="240.0" y="339.0" font-family="'Source Sans 3','Source Sans Pro','Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#1F4E5F" text-anchor="middle">55 m²</text>
+<rect x="63" y="290" width="22" height="70" fill="#B9785E" stroke="#2B3A40" stroke-width="2"/>
+<line x1="220" y1="170" x2="220" y2="210" stroke="#2B3A40" stroke-width="2"/>
+<line x1="236" y1="170" x2="236" y2="210" stroke="#2B3A40" stroke-width="2"/>
+<line x1="252" y1="170" x2="252" y2="210" stroke="#2B3A40" stroke-width="2"/>
+<line x1="268" y1="170" x2="268" y2="210" stroke="#2B3A40" stroke-width="2"/>
+<line x1="284" y1="170" x2="284" y2="210" stroke="#2B3A40" stroke-width="2"/>
+<line x1="300" y1="170" x2="300" y2="210" stroke="#2B3A40" stroke-width="2"/>
+<line x1="316" y1="170" x2="316" y2="210" stroke="#2B3A40" stroke-width="2"/>
+<rect x="212" y="170" width="116" height="40" fill="none" stroke="#2B3A40" stroke-width="2"/>
+<rect x="570" y="130" width="220" height="300" fill="#E3E7E4" stroke="#2B3A40" stroke-width="3"/><text x="680.0" y="285.0" font-family="'Source Sans 3','Source Sans Pro','Segoe UI',Arial,sans-serif" font-size="16" font-weight="600" fill="#2B3A40" text-anchor="middle">Dubbele garage</text>
+<rect x="60" y="70" width="510" height="360" fill="none" stroke="#2B3A40" stroke-width="7"/>
+<rect x="570" y="130" width="220" height="300" fill="none" stroke="#2B3A40" stroke-width="6"/>
+<rect x="230" y="65" width="50" height="10" fill="#D9A441"/>
+<text x="255" y="58" font-family="'Source Sans 3','Source Sans Pro','Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#2B3A40" text-anchor="middle">voordeur</text>
+<rect x="590" y="125" width="80" height="10" fill="#D9A441"/>
+<rect x="690" y="125" width="80" height="10" fill="#D9A441"/>
+<rect x="100" y="430" width="280" height="80" fill="#EFE4CB" stroke="#2B3A40" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="240" y="476" font-family="'Source Sans 3','Source Sans Pro','Segoe UI',Arial,sans-serif" font-size="16" font-weight="600" fill="#2B3A40" text-anchor="middle">Terras</text>
+<text x="660" y="490" font-family="'Source Sans 3','Source Sans Pro','Segoe UI',Arial,sans-serif" font-size="16" font-weight="700" fill="#6F9A73" text-anchor="middle">Tuin rondom</text>
+<text x="420.0" y="578" font-family="'Source Sans 3','Source Sans Pro','Segoe UI',Arial,sans-serif" font-size="14" font-weight="400" fill="#55636A" text-anchor="middle">Schematische plattegrond, niet op schaal. Onder de woning ligt een kelder.</text>
+</svg>
